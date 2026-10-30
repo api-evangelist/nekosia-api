@@ -1,4 +1,4 @@
-# nekosia
+# Nekosia API
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,4 +64,118 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Nekosia is a free, keyless anime-image REST API serving cute anime 'neko' (catgirl) imagery and related metadata, backed by the provider's own Booru. Responses are JSON with rich metadata including dominant colors, image variants, dimensions, tags, ratings, and source attribution.
+Nekosia is a free, keyless anime-image REST API serving cute anime "neko" (catgirl) imagery and related metadata, backed by the provider's own Booru. Three documented GET operations return JSON carrying dominant colours, original and compressed image variants, dimensions, tags, content ratings, anime and character names, the original source and full artist attribution. No API key, no registration and no account are required; rate limits are enforced per IP address and reported through standards-track RateLimit response headers. Standard public use is free, but commercial use requires prior written consent from the operator.
+
+**Areas:** Anime · neko · nekos · neko api · booru · Image · Media · Entertainment · Free API · Open Access
+
+## Nekosia API on APIs.io
+
+Everything profiled for Nekosia API is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/nekosia/](https://apis.io/providers/nekosia/)** — or go straight to one of the APIs or properties below.
+
+### APIs (1)
+
+- [Nekosia REST API](https://apis.io/apis/nekosia/nekosia-rest-api/) — Free keyless RESTful JSON API serving random anime/neko images across many categories with rich metadata, a tags endpoint, session mechanism, and content…
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Examples (7)
+
+Example requests and responses.
+
+- [Nekosia Api Root 200](https://apis.io/examples/nekosia/nekosia-api-root-200/)
+- [Nekosia Error 400 No Match](https://apis.io/examples/nekosia/nekosia-error-400-no-match/)
+- [Nekosia Error 404 Not Found](https://apis.io/examples/nekosia/nekosia-error-404-not-found/)
+- [Nekosia Get Image By Id 200](https://apis.io/examples/nekosia/nekosia-get-image-by-id-200/)
+- [Nekosia Images Category 200](https://apis.io/examples/nekosia/nekosia-images-category-200/)
+- [Nekosia Images Nothing 200](https://apis.io/examples/nekosia/nekosia-images-nothing-200/)
+- [Nekosia Tags 200](https://apis.io/examples/nekosia/nekosia-tags-200/)
+
+#### Security (3)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Nekosia Authentication](https://apis.io/security/nekosia/nekosia-authentication/)
+- [Nekosia Domain Security](https://apis.io/security/nekosia/nekosia-domain-security/)
+- [Nekosia Vulnerability Disclosure](https://apis.io/security/nekosia/nekosia-vulnerability-disclosure/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Nekosia Plans Pricing](https://apis.io/plans/nekosia/nekosia-plans-pricing/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [Nekosia Rate Limits](https://apis.io/rate-limits/nekosia/nekosia-rate-limits/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://nekosia.cat/)
+- [Documentation](https://nekosia.cat/documentation?page=introduction)
+- [Getting started](https://nekosia.cat/documentation?page=getting-started)
+- [API reference](https://nekosia.cat/documentation?page=endpoints)
+- [Support](https://discord.gg/pba76vJhcP)
+- [Changelog](https://nekosia.cat/documentation?page=changelog)
+- [Terms of service](https://nekosia.cat/documentation?page=tos)
+- [Privacy policy](https://nekosia.cat/documentation?page=privacy-policy)
+- [GitHub](https://github.com/Nekosia-API)
+- [Status](https://status.nekosia.cat)
+
+## API Evangelist rating
+
+**Kin Score 36.1** — thin · rubric 0.24.0 · scored 2026-10-17
+
+| Facet | Score |
+|---|---|
+| Discoverability | 73.2 |
+| Contract quality | 6.5 |
+| Contract governance | 18.2 |
+| Operational transparency | 36.8 |
+| Developer ergonomics | 61.9 |
+| Access clarity | 27.6 |
+
+**Agent readiness 9.2** — agent-aware
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | — |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | — |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | — |
+| Error Semantics | documented (partial credit) |
+| OpenAPI Examples | documented (partial credit) |
+| Rate Limit Signal | documented (partial credit) |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+
+**Regulatory alignment 30.4** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/nekosia/](https://apis.io/providers/nekosia/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Nekosia API: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/nekosia/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
